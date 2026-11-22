@@ -1,0 +1,18 @@
+
+flowchart TB
+    subgraph LAB["VirtualBox Host-only Network — 192.168.56.0/24"]
+        DC["DC01<br/>Windows Server 2022<br/>192.168.56.40<br/>AD DS + DNS"]
+        SOC["SOC01<br/>Ubuntu Server<br/>192.168.56.10<br/>Wazuh SIEM"]
+        WIN1["WIN11-01<br/>Windows 11<br/>192.168.56.20"]
+        WIN2["WIN11-02<br/>Windows 11<br/>192.168.56.50"]
+        KALI["KALI-01<br/>Kali Linux<br/>192.168.56.30"]
+    end
+
+    WIN1 -->|"Domain services / DNS"| DC
+    WIN2 -->|"Domain services / DNS"| DC
+    DC -->|"Security telemetry"| SOC
+    WIN1 -->|"Endpoint telemetry"| SOC
+    WIN2 -->|"Endpoint telemetry"| SOC
+    KALI -.->|"Authorised assessment"| DC
+    KALI -.->|"Authorised assessment"| WIN1
+    KALI -.->|"Authorised assessment"| WIN2

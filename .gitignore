@@ -1,0 +1,97 @@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Virtual machines and virtual disks
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.vbox
+*.vbox-prev
+*.sav
+*.vbox-tmp
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.ppk
+credentials.*
+secrets.*
+passwords.*
+authd.pass
+client.keys
+
+# Private SSH material
+id_rsa
+id_ed25519
+id_ecdsa
+
+# Windows authentication and credential artefacts
+*.kirbi
+*.ccache
+*.kcache
+*.kirbi*
+*.dmp
+*.dump
+ntds.dit
+SAM
+SYSTEM
+SECURITY
+
+# Hash and credential exports
+*.hash
+*.hashes
+*.ntlm
+*.secrets
+*.potfile
+
+# Database and backup files
+*.bak
+*.backup
+*.sqlitedb
+*.sqlite
+*.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.old
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PowerShell history
+ConsoleHost_history.txt
+
+# Wazuh agent/server sensitive files
+ossec.conf.local
+wazuh-passwords.txt
+
+# Large generated reports and archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
