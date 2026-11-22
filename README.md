@@ -114,21 +114,23 @@ Each assessment will follow a documented process:
 6. **Remediate:** Apply appropriate security controls.
 7. **Validate:** Repeat the test to assess the effectiveness of remediation.
 
+
 ## Repository Structure
 
 ```text
 architecture/       Network topology and asset inventory
-deployment/         Infrastructure deployment documentation
-active-directory/   AD structure, accounts, groups and policies
-offensive/          Authorised security assessment
-defensive/          Logging, detection and hardening
-scripts/            Supporting PowerShell and Kali scripts
-incidents/          Security investigation write-ups
-test-results/       Purple Team validation results
-evidence/           Sanitised screenshots and supporting evidence
-reports/            Assessment and project reports
-references/         Technical references and documentation
+deployment/          Infrastructure deployment documentation
+active-directory/    AD structure, accounts, groups and policies
+offensive/           Authorised security assessment
+defensive/           Logging, detection and hardening
+scripts/             Supporting PowerShell and Kali scripts
+incidents/           Security investigation write-ups
+test-results/        Purple Team validation results
+evidence/             Sanitised screenshots and supporting evidence
+reports/              Assessment and project reports
+references/           Technical references and documentation
 ```
+
 
 ## Security and Scope
 
