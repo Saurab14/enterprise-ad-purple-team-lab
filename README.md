@@ -148,17 +148,18 @@ The repository documents defensive assessment, detection and remediation. It doe
 
 | Phase | Activity | Status |
 |---|---|---|
-| 1 | Virtual lab architecture and networking | In progress |
+| 1 | Virtual lab architecture and networking | Completed |
 | 2 | Active Directory Domain Controller deployment | Completed |
-| 3 | Organisational unit design | Planned / being documented |
-| 4 | Users, groups and service accounts | Not started |
-| 5 | Group Policy and security configuration | Not started |
-| 6 | Workstation domain joining | Not started |
-| 7 | Windows auditing and Sysmon | Not started |
-| 8 | Wazuh integration and validation | Not started |
-| 9 | Offensive security assessments | Not started |
-| 10 | Detection engineering and investigation | Not started |
-| 11 | Hardening and purple team retesting | Not started |
+| 3 | Organisational Unit (OU) design and implementation | Completed |
+| 4 | Domain users and security group implementation | Completed |
+| 5 | Service account configuration and assessment | Planned |
+| 6 | Windows workstation deployment and domain joining | Completed |
+| 7 | Group Policy and security baseline configuration | Not Started |
+| 8 | Windows security auditing and Sysmon integration | Not Started |
+| 9 | Wazuh integration and Active Directory monitoring | Not Started |
+| 10 | Custom detection engineering and validation | Not Started |
+| 11 | Purple Team security assessments and controlled testing | Not Started |
+| 12 | Incident investigation, documentation and reporting | Not Started |
 
 *Progress is updated as each phase is implemented and verified.*
 
