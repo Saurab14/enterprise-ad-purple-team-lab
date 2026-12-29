@@ -154,7 +154,7 @@ The repository documents defensive assessment, detection and remediation. It doe
 | 4 | Domain users and security group implementation | Completed |
 | 5 | Service account configuration and assessment | Planned |
 | 6 | Windows workstation deployment and domain joining | Completed |
-| 7 | Group Policy and security baseline configuration | Not Started |
+| 7 | Group Policy and security baseline configuration | Completed |
 | 8 | Windows security auditing and Sysmon integration | Not Started |
 | 9 | Wazuh integration and Active Directory monitoring | Not Started |
 | 10 | Custom detection engineering and validation | Not Started |
